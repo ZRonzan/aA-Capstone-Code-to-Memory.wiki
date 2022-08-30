@@ -1,1 +1,1 @@
-![Brainscape clone](https://user-images.githubusercontent.com/100141010/187341894-10069b09-4691-48f3-84e6-9740f8a1535b.png)
+![Brainscape clone (1)](https://user-images.githubusercontent.com/100141010/187347381-6dd01518-3aef-4297-b9c3-385e8dc87bd6.png)
