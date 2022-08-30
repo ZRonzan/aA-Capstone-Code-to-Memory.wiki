@@ -318,7 +318,7 @@ Creates and returns a new class.
 Updates and returns an edited class.
 
 - Require Authentication: true
-- Require proper authorization: Watchlist must belong to the current user
+- Require proper authorization: Class must belong to the current user
 - Request
 
   - Method: PUT
@@ -402,7 +402,7 @@ Deletes an existing class.
     }
     ```
 
-- Error response: Couldn't find a Watchlist with the specified id
+- Error response: Couldn't find a Class with the specified id
 
   - Status Code: 404
   - Headers:
@@ -512,6 +512,70 @@ Add a deck to a class specified by its Id.
     {
       "message": "Class already has this deck",
       "statusCode": 400
+    }
+    ```
+
+## Edit a Deck
+
+Updates and returns an edited Deck.
+
+- Require Authentication: true
+- Require proper authorization: Deck must belong to the current user
+- Request
+
+  - Method: PUT
+  - URL: /api/classes/:classId/decks/:deckid
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+
+    }
+    ```
+
+- Successful Response
+
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+
+    }
+    ```
+
+- Error Response: Body validation error
+
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {
+
+      }
+    }
+    ```
+
+- Error response: Couldn't find a Deck with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Deck couldn't be found",
+      "statusCode": 404
     }
     ```
 
@@ -666,6 +730,70 @@ Add a deck to a class specified by its Id.
     ```json
     {
       "message": "Deck couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+## Edit a Card
+
+Updates and returns an edited Card.
+
+- Require Authentication: true
+- Require proper authorization: Deck must belong to the current user
+- Request
+
+  - Method: PUT
+  - URL: /api/decks/:deckid/cards/:cardId
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+
+    }
+    ```
+
+- Successful Response
+
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+
+    }
+    ```
+
+- Error Response: Body validation error
+
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Validation Error",
+      "statusCode": 400,
+      "errors": {
+
+      }
+    }
+    ```
+
+- Error response: Couldn't find a Card with the specified id
+
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "message": "Card couldn't be found",
       "statusCode": 404
     }
     ```
