@@ -45,14 +45,10 @@
 
 ### Viewing Portfolio
 
-* As a logged-in user, I want to be able to view my portfolio.
+* As a logged-in user, I want to be able to view my dashboard.
   * When I'm on the `/dashboard/` page:
     * I can view the classes I own
-    * I can view the latest class I have added to my dashboard and its associated decks
-
-* As a logged in user, I interact with my classes and decks.
-  * When I'm on the `/watchlist/:id` page.
-      * I can add and delete stocks on that watchlist.
+    * I can view the latest class I have added to my dashboard and its associated decks.
 
 
 ## Classes
@@ -68,19 +64,20 @@
 
 * As a logged in user, I want to be able to view my class.
   * When I'm on the `/dashboard/:classId/about` page:
-    * I can view the specific class I have created and its "about" information (if provided during class creation).
+    * I can view the specific class I have created and its "about" information.
 
 ### Updating classes
 
 * As a logged in user, I want to be able to edit my classes .
   * When I'm on the `/dashboard/:classId/about` or `/dashboard/:classId/decks` page.
       * I can edit a class that I have created using the ellipses next to the class name.
+      * I can edit the about details using the edit button on the /about page for that class
 
-### Deleting watchlist
+### Deleting class
 
 * As a logged in user, I want to be able to delete my classes .
-  * When I'm on the `/dashboard/:classId/about` or `/dashboard/:classId/decks` page.
-      * I can delete a class that I have created using the ellipses next to the class name.
+  * When I'm on the `/dashboard` page.
+      * I can delete a class that I have created using the delete icon next to the class card.
 
 ## Decks
 
@@ -114,24 +111,59 @@
 ### Create a new card
 
 * As a logged in user, I want to be able to create new cards for a deck.
-  * When I'm on the `/dashboard/:classId/decks/:deckId/cards` page:
+  * When I'm on the `/dashboard/:classId/decks/:deckId/preview` page:
     * I can create and submit a new deck with a name and objective using the "+" icon on the right of the page.
       * So that I can add cards to a deck I have created.
 
 ### Viewing cards
 
 * As a logged in user, I want to be able to view my cards.
-  * When I'm on the `/dashboard/:classId/decks/:deckId/cards` page:
-    * I can browse the cards in the deck using the "browse deck" tab.
+  * When I'm on the `/dashboard/:classId/decks/:deckId/browse` or `/dashboard/:classId/decks/:deckId/preview` page:
+    * I can browse the cards in the deck using the "browse/study" or "preview" tabs.
 
 ### Updating cards
 
 * As a logged in user, I want to be able to edit my cards.
-  * When I'm on the `/dashboard/:classId/decks/:deckId/cards` page.
-      * I can edit a card that I have created using the "edit card" tab.
+  * When I'm on the `/dashboard/:classId/decks/:deckId/preview` page.
+      * I can edit a card that I have created using the "edit card" icon next to a card preview.
 
 ### Deleting a card
 
 * As a logged in user, I want to be able to delete my cards.
-  * When I'm on the `/dashboard/:classId/decks/:deckId/cards` page.
-      * I can delete a card that I have created using the "edit card" tab.
+  * When I'm on the `/dashboard/:classId/decks/:deckId/preview` page.
+      * I can delete a card that I have created using the "edit card" icon next to a card preview.
+
+## Study/mastery score
+
+### Create a new mastery score for a card
+
+* As a logged in user, I want to be able to create a new mastery score for a card I have viewed.
+  * When I'm on the `/dashboard/:classId/decks/:deckId/browse` page:
+    * I can create a new mastery record by clicking on a rating after revealing the answer to a card (if a rating has not been given to the card 
+      previously (border color is grey)
+
+### Viewing mastery scores
+
+* As a logged in user, I want to be able to view my mastery scores for cards in a deck.
+  * When I'm on the `/dashboard/:classId/decks/:deckId/browse` or `/dashboard/:classId/decks/:deckId/preview` page:
+    * I can browse the cards in the deck and see a color underneath corresponding to the rating i have given it previously.
+        * 1 - Purple
+        * 2 - Orange
+        * 3 - Yellow
+        * 4 - Green
+        * 5 - Blue
+        * No rating given yet - Grey
+
+### Updating mastery score for a card
+
+* As a logged in user, I want to be able to change my mastery score for a card.
+  * When I'm on the `/dashboard/:classId/decks/:deckId/browse` page.
+      * I can edit the mastery score for a card by clicking on a different rating if a previous rating already exists (i.e. a border color has been 
+        assigned).
+
+### Deleting mastery scores
+
+* As a logged in user, I want to be able to delete mastery scores for a deck or class.
+  * When I'm on the `/dashboard/:classId/decks` or `/dashboard/:classId/decks/:deckId/browse` pages.
+      * I can reset (by deleting associated mastery records) my mastery progress by clicking the reset progress buttons when viewing a class or specific 
+        deck
