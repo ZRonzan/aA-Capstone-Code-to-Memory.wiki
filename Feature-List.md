@@ -37,7 +37,3 @@ Below is a list of features included within this application:
 ## Adding other user classes to the dashboard (Planned additional feature)
 - Users will be able to add other classes created by other users to their dashboard to use as study material.
 - Classes, decks and cards from other users will not be able to be edited.
-
-## Study (Planned additional feature)
-- Users will be able to study decks by clicking the study button for a deck. 
-- Users will be able to provide feedback on their confidence for the deck cards and receive feedback of their mastery of each class on the main dashboard
