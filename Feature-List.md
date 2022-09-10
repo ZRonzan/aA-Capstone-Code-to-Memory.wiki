@@ -29,7 +29,12 @@ Below is a list of features included within this application:
 - Users who have created the deck are also able to add, modify or remove cards from the deck
 - Users can use these cards to study topics outlined in the class description or deck details
 
-## Adding other user classes to the dashboard
+## Mastery Score
+- On the deck browse/study page, a user is able to reveal card answers and assign a mastery score to each card.
+- Users who have created the mastery record are also able to update and delete their mastery scores for decks and classes.
+- Users can view their mastery scores for cards in a deck as indicated by color coded borders matching the colors of the mastery scores when in the browse/study feature
+
+## Adding other user classes to the dashboard (Planned additional feature)
 - Users will be able to add other classes created by other users to their dashboard to use as study material.
 - Classes, decks and cards from other users will not be able to be edited.
 
